@@ -1,0 +1,42 @@
+{
+  "main_coordinates_m": {
+    "original_filename": "0606-726z.pkl",
+    "original_sha256": "18358e0e1b880cf1e5affaa124924b3e651e916dc145062c039ce1431d3a9acf",
+    "array_sha256": "d999d5e976b52e14cc61cd096873546ced10b16ed030b8c636a8e38d6680f3ca",
+    "shape": [
+      726,
+      3
+    ],
+    "dtype": "float32"
+  },
+  "shim_coordinates_m": {
+    "original_filename": "0606-50shimming.pkl",
+    "original_sha256": "f90f09d9c282560761efe2db4bf3e54ebc8dd8dd461728565b8789ada2a1b695",
+    "array_sha256": "8f589e1ed1b9d89412d974b2915256cd2b83815c816f821403e6e26f7440ef3b",
+    "shape": [
+      50,
+      3
+    ],
+    "dtype": "float32"
+  },
+  "moves_m": {
+    "original_filename": "0606-726zshimming-fov20-cnn-1d-0606-BestMoves",
+    "original_sha256": "ad4cc245b5b321c19a4111a3b88a0e125459723c7ed0bb63004d0fd669e46557",
+    "array_sha256": "10b51b136205ad271a6cebeaf8649b74f4d48bae0da0d59a6cd805fe4812f8a3",
+    "shape": [
+      776,
+      3
+    ],
+    "dtype": "float32"
+  },
+  "angles_rad": {
+    "original_filename": "0606-726zshimming-fov20-cnn-1d-0606-BestAngles",
+    "original_sha256": "953d3211edf8d62e947dec4d798fa44bc841764b5a1ed61b5cc947ded6d3b288",
+    "array_sha256": "4f380d021aa6c2e19985653ac0cb2e1ab8a240f1393545c133ad2bf9d74704cb",
+    "shape": [
+      776,
+      1
+    ],
+    "dtype": "float32"
+  }
+}
