@@ -14,7 +14,6 @@ The author's environment is Linux with an NVIDIA A6000 GPU:
 | cuDNN | 8.2.0 |
 | NumPy | 1.22.4 |
 
-The reported system CUDA support is 12.8; the supplied PyTorch environment uses CUDA 11.3.
 
 ```bash
 conda env create -f environment.yml
