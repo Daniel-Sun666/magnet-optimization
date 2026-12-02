@@ -40,7 +40,6 @@ Each run saves `config.json` once. When an evaluated geometry sets a new lowest 
 python verify.py --result runs/my_run/best_result.npz
 ```
 
-The field equations, movement/angle constraints, network forward computation, and default optimization settings follow the supplied code. Unused layers and historical code have been removed. Random optimization trajectories can differ across systems; verification of the supplied final geometry does not require retraining.
 
 ## Verify the published result
 
