@@ -78,5 +78,3 @@ requirements-verify.txt        CPU verification dependency
 ```
 
 Run the basic checks with `python -m unittest discover -s tests`.
-
-No repository-wide license has been added. See `NOTICE.md` for the source attribution retained from the supplied entry script.
