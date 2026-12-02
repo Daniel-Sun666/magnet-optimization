@@ -10,7 +10,7 @@ The author's environment is Linux with an NVIDIA A6000 GPU:
 |---|---|
 | Python | 3.9.13 |
 | PyTorch | 1.11.0 |
-| PyTorch CUDA runtime | 11.3 |
+| PyTorch CUDA | 11.3 |
 | cuDNN | 8.2.0 |
 | NumPy | 1.22.4 |
 
