@@ -77,3 +77,9 @@ requirements-verify.txt        CPU verification dependency
 ```
 
 Run the basic checks with `python -m unittest discover -s tests`.
+
+## COMSOL Simulation Models
+
+The finite-element simulation models were developed using
+COMSOL Multiphysics 6.0 and are available in the
+[Releases](../../releases) section of this repository.
