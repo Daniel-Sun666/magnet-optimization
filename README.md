@@ -4,7 +4,7 @@ Optimize the positions and angles of 726 main magnets and 50 shim magnets using 
 
 ## Environment
 
-The author's environment is Linux with an NVIDIA A6000 GPU:
+The environment is Linux with an NVIDIA A6000 GPU:
 
 | Component | Version |
 |---|---|
